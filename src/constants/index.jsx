@@ -20,11 +20,11 @@ export const MARQUEE_TEXT =
 export const PROJECTS = [
   {
     id: 1,
-    title: "Internal Knowledge Assistant (RAG)",
+    title: "RAG Assistant",
     description:
-      "An enterprise-style RAG-based AI assistant that answers queries strictly from internal documents. Implements semantic chunking, Gemini embeddings, and Pinecone vector search with a grounded LLaMA model to deliver accurate, context-aware responses.",
+      "Built an enterprise-style **Agentic RAG AI assistant** using Next.js, FastAPI, LangChain, and LangGraph to answer queries from internal documents. Implemented document ingestion, recursive chunking, Gemini embeddings, and Pinecone vector search with **query rewriting, document grading, MMR retrieval, and metadata filtering**. Features conversational memory, conditional workflow routing, source attribution, and real-time streaming responses. Uses PostgreSQL for persistent document and conversation management, with Docker-based containerization and cloud deployment.",
     imgSrc: RAGProject,
-    link: "https://company-internal-chat-bot.vercel.app/",
+    link: "https://rag-assistant-frontend-nine.vercel.app/",
   },
   {
     id: 2,
